@@ -11,13 +11,12 @@ generazione ~75-120 tok/s misurati su AMD RX 7900 XT via ROCm.
 
 Prefill dell orchestrazione Mind
 ---------------------------------
-Il collo di bottiglia non e il modello ma i 20k token di system prompt
-dell orchestrazione. Il server parte con prompt-cache attiva e un warmup
-all avvio che pre-riempie la KV con il preamble standard, cosi le richieste
-condividono il prefisso e saltano il prefill.
+Il server parte con prompt-cache attiva e un warmup all avvio che
+pre-riempie la KV con il preamble standard dell orchestrazione, cosi le
+richieste condividono il prefisso e partono subito senza ricalcolarlo.
 Vedi scripts/warmup.ps1 e la configurazione in configs/.
 
-Orchestrazione: https://github.com/INSERIRE-LINK-MIND-QUI
+Orchestrazione: https://github.com/Kyriga-CGX/mind-system
 
 Struttura
 ---------
