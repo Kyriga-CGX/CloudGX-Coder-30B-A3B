@@ -1,6 +1,6 @@
 ﻿CloudGX-Coder-30B-A3B
 =====================
-Modello coder per giochi 3D e 2.5D su Unity, pensato per schede consumer da 20+ GB di VRAM.
+Coder con training LoRA fatto per Unity, per fare giochi 3D, 2.5D e open world, pensato per schede consumer da 20+ GB di VRAM.
 
 Come gira su 20GB
 -----------------
