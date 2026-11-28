@@ -6,16 +6,20 @@
 ![vram](https://img.shields.io/badge/VRAM-20GB_consumer-red)
 ![context](https://img.shields.io/badge/context-128k_MIX-purple)
 
-Coder generalista con training LoRA orientato a Unity e ai giochi 3D, 2.5D e open world,
-ma capace su coding generale, ragionamento, testi e multilinguismo. Pensato per schede consumer da 20+ GB di VRAM.
+Coder completo per lo sviluppo software: backend e API, frontend e siti vetrina,
+app, database, script e tooling, refactoring e debug — con training LoRA che aggiunge
+una specializzazione reale su Unity (giochi 3D, 2.5D, open world). Pensato per girare
+su schede consumer da 20+ GB di VRAM.
 
 ## Highlights
 
 - **MoE da 30.5B che gira come un 8B**: 3.3B di parametri attivi per token,
   circa 118 tok/s misurati su RX 7900 XT contro circa 32 di un denso 27B pari quant.
 - **128k di contesto su 20GB**: pesi in VRAM, KV-cache in MIX VRAM+RAM.
-- **Coder completo, forte su Unity**: coding generale, refactoring, tool calling e agentico,
-  con specializzazione verificata a mano su Unity (controller 3D, 2.5D, chunk manager, save, pool).
+- **Sviluppo software a tutto campo**: backend, API REST, frontend, siti vetrina, app,
+  database, script, refactoring, debug e tool calling agentico.
+- **Specializzazione Unity verificata**: controller 3D terza persona, isometrico 2.5D,
+  chunk manager open world, save system, object pool, EnemyAI — testati a mano uno per uno.
 - **Pronto per gli agent**: endpoint OpenAI-compatible, config opencode inclusa.
 
 ## Il modello: perche A3B
