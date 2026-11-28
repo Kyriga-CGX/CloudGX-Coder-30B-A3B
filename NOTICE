@@ -1,0 +1,5 @@
+﻿CloudGX-Coder-30B-A3B
+Copyright 2026 Giovanni Faggiano (Cloud-GX)
+
+Fine-tune di un modello base con licenza Apache 2.0 (vedi LICENSE).
+Modifiche rispetto alla base: specializzazione Unity 3D/2.5D + identita CloudGX.

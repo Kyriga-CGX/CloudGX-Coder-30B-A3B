@@ -1,0 +1,7 @@
+﻿-m "D:\LLM uncensured\CloudGX-Coder-30B-A3B_gguf\CloudGX-Coder-30B-A3B-Q4_K_M.gguf"
+--n-gpu-layers 99
+-c 131072
+--cache-type-k q8_0
+--cache-type-v q8_0
+--prompt-cache-all
+--port 8081
