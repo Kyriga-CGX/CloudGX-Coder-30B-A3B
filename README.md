@@ -1,6 +1,6 @@
 ﻿CloudGX-Coder-30B-A3B
 =====================
-Modello coder per giochi 3D e 2.5D su Unity (C# di qualita AAA), pensato per schede consumer da 20+ GB di VRAM.
+Modello coder per giochi 3D e 2.5D su Unity, pensato per schede consumer da 20+ GB di VRAM.
 
 Come gira su 20GB
 -----------------
