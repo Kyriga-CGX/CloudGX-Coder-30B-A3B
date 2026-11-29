@@ -93,10 +93,16 @@ http://127.0.0.1:8081/v1, modello cloudgx-coder, 128k).
 - Chunk manager open world con pool e render distance.
 - Save system versionato, object pool generico, EnemyAI con NavMesh.
 
+## Stato
+
+- Identita CloudGX cotta nei pesi v3 (verificata: chi sei / chi ti ha creato).
+- Specializzazione Unity verificata (controller, chunk, save, pool, EnemyAI).
+- Pesi su Hugging Face al giro di rifinitura. Questo repo: codice e docs.
+
 ## Roadmap
 
-- Identita CloudGX nativa e dataset ampliato su codice Unity reale.
-- Pesi su Hugging Face al completamento. Questo repo: codice e docs.
+- Dataset ampliato su codice Unity reale + giro di consolidamento.
+- Contesto lungo oltre 128k e quant piu piccoli.
 
 ## Licenza
 
