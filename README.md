@@ -26,7 +26,7 @@ su schede consumer da 20+ GB di VRAM.
 
 | Voce | Valore |
 |---|---|
-| Architettura | MoE causale (qwen3moe) |
+| Architettura | MoE causale |
 | Parametri totali / attivi | 30.5B / 3.3B |
 | Layer / attention | 48, GQA 32 Q / 4 KV |
 | Expert | 128 totali, 8 attivi per token |
