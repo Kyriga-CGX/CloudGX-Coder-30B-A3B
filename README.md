@@ -92,18 +92,51 @@ http://127.0.0.1:8081/v1, modello cloudgx-coder, 128k).
 - Chunk manager open world con pool e render distance.
 - Save system versionato, object pool generico, EnemyAI con NavMesh.
 
-## Stato
+﻿## Il modello in profondita
 
-CloudGX-Coder-30B-A3B e un coder MoE da 30.5B totali e 3.3B attivi per token:
-ragiona da grande, gira da piccolo. Pesa 17.3 GB in Q4_K_M e sta su una
-consumer da 20 GB, con finestra fino a 128k grazie al MIX VRAM+RAM della KV.
-Risponde come CloudGX, creato da Giovanni Faggiano, e scrive codice di
-produzione: backend, API, frontend, vetrine, app, refactoring, piu la
-specializzazione Unity su cui e allenato (controller 3D, 2.5D, chunk open
-world, save, pool, EnemyAI, meteo, culling). In lavorazione: sistemi di
-ispirazione action-RPG (pooling avanzato, culling a budget, meteo dinamico)
-come base originale per mondi densi.
+CloudGX-Coder-30B-A3B e un coder MoE: 30.5 miliardi di parametri totali,
+3.3 miliardi attivi per token. La conoscenza scala coi totali, la velocita
+e la VRAM scalano con gli attivi — per questo ragiona da grande e gira da
+piccolo: 17.3 GB in Q4_K_M, circa 130 tok/s su una consumer da 20 GB.
 
+```mermaid
+flowchart LR
+    T[Token in] --> R[Router]
+    R -->|top-8 su 128 expert| A[3.3B params attivi]
+    R -->|126 expert spenti| S[27B a riposo]
+    A --> O[Token out]
+```
+
+### Come si comporta
+
+Risponde come CloudGX, creato da Giovanni Faggiano. Scrive codice di
+produzione — backend, API REST, frontend, siti vetrina, app, database,
+script, refactoring e debug — con tool calling agentico. Ha un training
+specializzato su Unity verificato a mano, pezzo per pezzo: controller 3D
+terza persona, isometrico 2.5D, chunk manager open world, save system
+versionato, object pool, EnemyAI con NavMesh.
+
+### Orchestrazione dentro
+
+Il server parte con prompt-cache attiva e un warmup che pre-riempie la KV
+con il preamble operativo: le richieste condividono il prefisso e partono
+subito. Perche cosi: il grosso del tempo non e nel modello ma nel prefill
+del contesto operativo (misurato: 145s a 20k token contro 3s a 2k).
+L orchestrazione e intercambiabile — scripts/warmup.ps1 e configs/ mostrano
+come montarne una diversa senza toccare i pesi.
+
+### Studio dei giochi, training nostro
+
+Per la direzione artistica e tecnica abbiamo mappato circa 1300 namespace
+di sistemi di giochi esistenti (senza nominarli e senza copiarne una riga):
+pooling, culling, meteo, sincronizzazione vista, loading screen, audio
+middleware, bundle async, netcode deterministico. Abbiamo studiato meshing,
+texture, asset, movimenti, stili di combattimento ed effetti particellari
+come pattern — e allenato il modello solo su reimplementazioni originali
+scritte da noi in quello spirito. Ogni generazione deve differire dal
+riferimento: e un gate, non un auspicio.
+
+I pesi saranno presto pubblici su Hugging Face. Questo repo: codice e docs.
 ## Roadmap
 
 - Dataset ampliato su codice Unity reale + giro di consolidamento.
