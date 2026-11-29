@@ -95,7 +95,7 @@ http://127.0.0.1:8081/v1, modello cloudgx-coder, 128k).
 
 ## Stato
 
-- Identita CloudGX cotta nei pesi v3 (verificata: chi sei / chi ti ha creato).
+- Identita CloudGX cotta nei pesi v3 (verificata: chi sei / chi ti ha creato, testo ufficiale).
 - Specializzazione Unity verificata (controller, chunk, save, pool, EnemyAI).
 - Pesi su Hugging Face al giro di rifinitura. Questo repo: codice e docs.
 
