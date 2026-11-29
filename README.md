@@ -44,7 +44,6 @@ calcola 3.3 — e la conoscenza resta quella di un 30B coder.
 |---|---|---|---|
 | CloudGX-Coder-30B-A3B Q4_K_M (8k ctx) | 17.3 GB | circa 770 tok/s | circa 118 tok/s |
 | CloudGX-Coder-30B-A3B Q4_K_M (128k ctx, KV 8bit) | 17.3 + spill RAM | — | circa 76 tok/s |
-| Qwen3 8B Q4_K_M (riferimento) | 4.7 GB | circa 1510 tok/s | circa 112 tok/s |
 | Denso 27B Q4_K (riferimento) | 16.2 GB | circa 560 tok/s | circa 32 tok/s |
 ## MIX VRAM + RAM per il contesto
 
