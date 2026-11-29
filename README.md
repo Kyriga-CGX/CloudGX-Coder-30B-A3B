@@ -139,9 +139,12 @@ riferimento: e un gate, non un auspicio.
 I pesi saranno presto pubblici su Hugging Face. Questo repo: codice e docs.
 ## Roadmap
 
-- Dataset ampliato su codice Unity reale + giro di consolidamento.
-- Contesto lungo oltre 128k e quant piu piccoli.
-
-## Licenza
-
-Apache-2.0 (LICENSE). Vedi NOTICE per le attribuzioni della base.
+- Contesto: 131072 token serviti oggi (KV 8bit in MIX). Prossimo: 262144 nativi,
+  a patto di reggere il prezzo (KV doppia, piu spill su RAM). Prima misuriamo
+  task veri oltre i 100k, poi decidiamo.
+- Gate di non regressione: ogni futuro training passa identita + 3 task Unity
+  inediti o viene scartato. Niente merge al buio.
+- Dataset originale in crescita: reimplementazioni nostre in stile action-RPG,
+  con regola varianza obbligatoria. E il vero patrimonio, non i pesi.
+- Pubblicazione pesi su Hugging Face dopo la verifica della v4.
+- Orchestrazione v3-beta in prova sul lavoro reale prima dell adozione.
