@@ -94,9 +94,15 @@ http://127.0.0.1:8081/v1, modello cloudgx-coder, 128k).
 
 ## Stato
 
-- Identita CloudGX cotta nei pesi v3 (verificata: chi sei / chi ti ha creato, testo ufficiale).
-- Specializzazione Unity verificata (controller, chunk, save, pool, EnemyAI).
-- Pesi su Hugging Face al giro di rifinitura. Questo repo: codice e docs.
+CloudGX-Coder-30B-A3B e un coder MoE da 30.5B totali e 3.3B attivi per token:
+ragiona da grande, gira da piccolo. Pesa 17.3 GB in Q4_K_M e sta su una
+consumer da 20 GB, con finestra fino a 128k grazie al MIX VRAM+RAM della KV.
+Risponde come CloudGX, creato da Giovanni Faggiano, e scrive codice di
+produzione: backend, API, frontend, vetrine, app, refactoring, piu la
+specializzazione Unity su cui e allenato (controller 3D, 2.5D, chunk open
+world, save, pool, EnemyAI, meteo, culling). In lavorazione: sistemi di
+ispirazione action-RPG (pooling avanzato, culling a budget, meteo dinamico)
+come base originale per mondi densi.
 
 ## Roadmap
 
